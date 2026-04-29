@@ -1,0 +1,34 @@
+{
+  "rooms": [
+    {
+      "id": 1,
+      "name": "Phòng 1",
+      "price": 2000000
+    },
+    {
+      "id": 2,
+      "name": "Phòng 2",
+      "price": 1500000
+    },
+    {
+      "id": 3,
+      "name": "Phòng 3",
+      "price": 1500000
+    },
+    {
+      "id": 5,
+      "name": "Phòng 5",
+      "price": 1500000
+    }
+  ],
+  "invoices": [],
+  "settings": {
+    "electricityPrice": 3500,
+    "waterPrice": 15000,
+    "trashFee": 20000,
+    "internetFee": 0,
+    "landlordName": "Chủ Trọ",
+    "landlordPhone": "0901234567",
+    "address": "123 Đường ABC, Phường XYZ, TP.HCM"
+  }
+}
